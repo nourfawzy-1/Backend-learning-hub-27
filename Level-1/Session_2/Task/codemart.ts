@@ -82,7 +82,7 @@ type WarehouseBin = [aisle: number, shelf: number];
 const mainBin: WarehouseBin = [4, 12];
 console.log(mainBin);
 
-// const invalidBin: WarehouseBin = [12, "A"];
+// const invalidBin: WarehouseBin = [12, "n"];
 
 
 
